@@ -3,8 +3,8 @@
   "revision": "daily_public_1",
   "resetUtc": "00:00",
   "epoch": 3,
-  "publishedAtMillis": 1795912558295,
-  "day": 20786,
-  "contentHash": "60f37906d59b312e0aadc960cc847fc7b0b849e57a21cd46b0b8a29753bc958a",
-  "backup": false
+  "publishedAtMillis": 1796001580333,
+  "day": 20787,
+  "contentHash": "d46d7c87ec9ef66517b427e955642f2118011821e08c1e85b171be97d9bec84e",
+  "backup": true
 }
