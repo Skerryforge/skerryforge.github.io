@@ -22,5 +22,6 @@
   "blockers": [
     "Owner approval missing"
   ],
+  "difficulty": 7,
   "rationale": "Verified static route and complete-task scoring budget. Current global physics applies. Optional play-test; owner approval remains separate."
 }
